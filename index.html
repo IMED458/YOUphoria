@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="ka" data-look="pearl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#172d40">
+  <meta name="description" content="YOUphoria — იპოვე შენი სურნელი. სუნამოების კოლექცია, სასაჩუქრე ბოქსები და უფასო მიწოდება საქართველოს მასშტაბით.">
+  <meta property="og:title" content="YOUphoria — The art of being you.">
+  <meta property="og:description" content="სურნელი, რომელიც შენს ამბავს ჰყვება. აღმოაჩინე YOUphoria-ს კოლექცია.">
+  <meta property="og:type" content="website">
+  <title>YOUphoria — The art of being you.</title>
+  <link rel="icon" href="assets/favicon-pearl.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/pearl-smoke.webp" as="image" type="image/webp">
+  <link rel="stylesheet" href="fonts.css">
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="theme.css">
+  <link rel="stylesheet" href="hero.css">
+  <link rel="stylesheet" href="pearl.css">
+  <link rel="preload" href="assets/cormorant-italic.ttf" as="font" type="font/ttf" crossorigin>
+  <link rel="preload" href="assets/cormorant-regular.ttf" as="font" type="font/ttf" crossorigin>
+  <script src="products.js" defer></script>
+  <script src="shop.js" defer></script>
+  <script src="motion.js" defer></script>
+  <script src="site.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#collection" data-ka="კოლექციაზე გადასვლა" data-en="Skip to collection">კოლექციაზე გადასვლა</a>
+  <div class="announcement"><span data-ka="უფასო მიწოდება საქართველოს მასშტაბით" data-en="Complimentary delivery throughout Georgia">უფასო მიწოდება საქართველოს მასშტაბით</span></div>
+  <header id="site-header" class="site-header">
+    <a href="#" class="wordmark" aria-label="YOUphoria — მთავარი">YOU<span>phoria</span></a>
+    <nav class="main-nav" aria-label="მთავარი ნავიგაცია">
+      <a href="#collection" data-ka="კოლექცია" data-en="The collection">კოლექცია</a>
+      <a href="#scent-story" data-ka="შენი არომატი" data-en="Find your scent">შენი არომატი</a>
+      <a href="#gifting" data-ka="საჩუქრები" data-en="The art of gifting">საჩუქრები</a>
+      <a href="#about" data-ka="ჩვენ შესახებ" data-en="Our world">ჩვენ შესახებ</a>
+    </nav>
+    <div class="header-actions">
+      <button class="language-toggle" id="language-toggle" aria-label="Switch to English"><span class="language-active">KA</span><span class="language-divider">/</span><span class="language-other">EN</span></button>
+      <button class="icon-button" data-action="search" aria-label="ძიება" data-label-ka="ძიება" data-label-en="Search"><svg viewBox="0 0 24 24"><circle cx="10.8" cy="10.8" r="7.2"/><path d="m16.2 16.2 4.7 4.7"/></svg></button>
+      <button class="icon-button wishlist-nav" data-action="wishlist" aria-label="რჩეულები" data-label-ka="რჩეულები" data-label-en="Wishlist"><svg viewBox="0 0 24 24"><path d="M20.6 4.9a5.5 5.5 0 0 0-7.8 0L12 6l-.8-1.1a5.5 5.5 0 0 0-7.8 7.8L12 21l8.6-8.3a5.5 5.5 0 0 0 0-7.8Z"/></svg><span class="favorite-counter" data-wishlist-count>0</span></button>
+      <button class="icon-button cart-button" data-action="cart" aria-label="კალათა" data-label-ka="კალათა" data-label-en="Your selection"><svg viewBox="0 0 24 24"><path d="M5 7h14l1 14H4L5 7Z"/><path d="M8 8V6a4 4 0 0 1 8 0v2"/></svg><span data-cart-count>0</span></button>
+      <button class="icon-button menu-button" id="menu-toggle" aria-label="მენიუ" aria-expanded="false" aria-controls="mobile-nav"><svg viewBox="0 0 24 24"><path d="M3 8h18M3 16h18"/></svg></button>
+    </div>
+    <nav id="mobile-nav" class="mobile-nav" hidden aria-label="მობილური ნავიგაცია">
+      <a href="#collection" data-ka="კოლექცია" data-en="The collection">კოლექცია</a><a href="#scent-story" data-ka="იპოვე შენი არომატი" data-en="Find your scent">იპოვე შენი არომატი</a><a href="#gifting" data-ka="საჩუქრები" data-en="Gifting">საჩუქრები</a><a href="#about" data-ka="ჩვენ შესახებ" data-en="Our world">ჩვენ შესახებ</a><button data-action="wishlist" data-ka="შენი რჩეულები" data-en="Your wishlist">შენი რჩეულები</button>
+    </nav>
+    <div id="scent-progress" aria-hidden="true"></div>
+  </header>
+
+  <main>
+    <section id="hero" class="hero" aria-labelledby="hero-title">
+      <div class="hero-grain" aria-hidden="true"></div>
+      <div class="hero-silk" aria-hidden="true"></div>
+      <div class="hero-grid page-width">
+        <div class="hero-copy">
+          <h1 id="hero-title">The art of<br><em>being you.</em></h1>
+          <p class="hero-georgian" data-ka="სურნელი, რომელიც შენს ამბავს ჰყვება." data-en="A scent that tells your story.">სურნელი, რომელიც შენს ამბავს ჰყვება.</p>
+          <div class="hero-ctas"><a class="button button-cream" href="#collection" data-ka="აღმოაჩინე კოლექცია" data-en="Explore the collection">აღმოაჩინე კოლექცია</a><button class="text-button light" data-action="quiz" data-ka="იპოვე შენი არომატი" data-en="Find your scent">იპოვე შენი არომატი</button></div>
+        </div>
+        <div class="hero-visual">
+          <div id="hero-stage" class="hero-stage">
+            <div class="bottle-halo" aria-hidden="true"></div>
+            <canvas id="scent-canvas" aria-hidden="true"></canvas>
+            <div class="bottle-shadow" aria-hidden="true"></div>
+            <img id="hero-bottle" src="assets/kirke-packshot.png" alt="Tiziana Terenzi Kirkè" fetchpriority="high" data-rest-rotation="-12">
+            <span class="bottle-open" data-open-product="kirke" aria-hidden="true"></span>
+          </div>
+          <button class="hero-product-caption" data-open-product="kirke" aria-label="Kirkè-ის ნახვა" data-label-ka="Kirkè-ის ნახვა" data-label-en="View Kirkè by Tiziana Terenzi">
+            <span class="caption-name">Kirkè</span><span class="eyebrow">Tiziana Terenzi</span>
+            <span class="circle-button"><svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 5v14M5 12h14"/></svg></span>
+          </button>
+        </div>
+        <a class="hero-bottom" href="#collection"><span class="scroll-line" aria-hidden="true"></span><span>SCROLL TO DISCOVER</span></a>
+      </div>
+    </section>
+
+    <section class="service-strip" aria-label="Youphoria-ს მომსახურება">
+      <div><svg viewBox="0 0 32 32"><path d="M3 8h17v15H3zM20 13h5l4 6v4h-9M3 15h10"/><circle cx="8" cy="25" r="3"/><circle cx="24" cy="25" r="3"/></svg><span data-ka="უფასო მიწოდება საქართველოში" data-en="Complimentary delivery in Georgia">უფასო მიწოდება საქართველოში</span></div>
+      <div><svg viewBox="0 0 32 32"><path d="m16 3 3.5 9.5L29 16l-9.5 3.5L16 29l-3.5-9.5L3 16l9.5-3.5L16 3Z"/></svg><span data-ka="შერჩევა შენი გემოვნებით" data-en="A selection that feels like you">შერჩევა შენი გემოვნებით</span></div>
+      <div><svg viewBox="0 0 32 32"><path d="M4 14h24v14H4zM2 9h28v5H2zM16 9v19"/><path d="M16 9C5 10 6 1 10 3c3 0 6 6 6 6Zm0 0c11 1 10-8 6-6-3 0-6 6-6 6Z"/></svg><span data-ka="საჩუქარი განსაკუთრებული ადამიანისთვის" data-en="Gifts for someone extraordinary">საჩუქარი განსაკუთრებული ადამიანისთვის</span></div>
+    </section>
+
+    <section id="collection" class="collection section-space page-width" aria-labelledby="collection-title">
+      <div class="section-heading reveal"><div><p class="eyebrow burgundy">THE FRAGRANCE EDIT</p><h2 id="collection-title" data-ka="შენი ახალი ფავორიტი." data-en="Your next signature.">შენი ახალი ფავორიტი.</h2></div><p class="section-intro" data-ka="არომატები განსხვავებული ხასიათით. აირჩიე ის, რომელიც ყველაზე მეტად შენია." data-en="Distinctive fragrances. Different personalities. Find the one that feels most like you.">არომატები განსხვავებული ხასიათით. აირჩიე ის, რომელიც ყველაზე მეტად შენია.</p></div>
+      <div class="catalog-tools"><div class="category-tabs" aria-label="არომატის კატეგორია"><button class="is-active" data-category="all" aria-pressed="true" data-ka="ყველა" data-en="All scents">ყველა</button><button data-category="floral" aria-pressed="false" data-ka="ყვავილოვანი" data-en="Floral">ყვავილოვანი</button><button data-category="woody" aria-pressed="false" data-ka="ხისებრი" data-en="Woody">ხისებრი</button><button data-category="amber" aria-pressed="false" data-ka="ამბრისებრი" data-en="Amber">ამბრისებრი</button><button data-category="fresh" aria-pressed="false" data-ka="გრილი" data-en="Fresh">გრილი</button></div><div class="catalog-options"><span id="result-count">5 არომატი</span><label class="sort-wrap"><span class="sr-only" data-ka="დალაგება" data-en="Sort fragrances">დალაგება</span><select id="sort-select"><option value="featured" data-ka="შერჩეული" data-en="Featured">შერჩეული</option><option value="name" data-ka="სახელის მიხედვით" data-en="Name A–Z">სახელის მიხედვით</option><option value="brand" data-ka="ბრენდის მიხედვით" data-en="By house">ბრენდის მიხედვით</option></select><svg viewBox="0 0 16 16"><path d="m4 6 4 4 4-4"/></svg></label></div></div>
+      <div id="product-grid" class="product-grid"></div>
+      <noscript><p>კატალოგის სანახავად ჩართე JavaScript. შეკვეთისთვის მოგვწერე <a href="https://wa.me/995574132206">WhatsApp-ზე</a>.</p></noscript>
+      <div class="catalog-footer"><span class="catalog-note" data-ka="ფასი და ხელმისაწვდომობა ზუსტდება მაღაზიასთან." data-en="Prices and availability are confirmed by the boutique.">ფასი და ხელმისაწვდომობა ზუსტდება მაღაზიასთან.</span><a class="text-button" href="https://www.facebook.com/people/YOUphoria/61557939298526/" target="_blank" rel="noopener noreferrer" data-ka="მეტი ჩვენი კოლექციიდან" data-en="More from our collection">მეტი ჩვენი კოლექციიდან</a></div>
+    </section>
+
+    <section id="scent-story" class="scent-story" aria-labelledby="story-title">
+      <div class="story-image"><img src="assets/kilian-good-girl.jpg" alt="Kilian Good Girl Gone Bad — თეთრი ყვავილების კომპოზიცია" loading="lazy"><span class="image-caption">THE LANGUAGE OF SCENT</span><span class="story-image-word" aria-hidden="true">feel.</span></div>
+      <div class="story-copy"><div class="story-copy-inner reveal"><p class="eyebrow burgundy">A SCENT, A FEELING, A MEMORY.</p><h2 id="story-title" data-ka="შენი ხასიათი.&#10;შენი არომატი." data-en="Your personality.&#10;In a fragrance.">შენი ხასიათი.<br>შენი არომატი.</h2><p data-ka="ზოგი სურნელი პირველივე წამს გხიბლავს. ზოგი — თანდათან გიყვარდება. შენი არომატის პოვნა საკუთარი თავის ხელახლა აღმოჩენას ჰგავს." data-en="Some scents captivate in an instant. Others reveal themselves slowly. Finding your fragrance is a little like rediscovering yourself.">ზოგი სურნელი პირველივე წამს გხიბლავს. ზოგი — თანდათან გიყვარდება. შენი არომატის პოვნა საკუთარი თავის ხელახლა აღმოჩენას ჰგავს.</p><div class="scent-families"><span data-ka="ყვავილი" data-en="Petals">ყვავილი</span><span aria-hidden="true">✧</span><span data-ka="ხე" data-en="Woods">ხე</span><span aria-hidden="true">✧</span><span data-ka="ამბრა" data-en="Amber">ამბრა</span></div><button class="button button-burgundy" data-action="quiz" data-ka="იპოვე შენი სურნელი" data-en="Discover your scent">იპოვე შენი სურნელი</button><span class="quiz-small" data-ka="3 კითხვა · შენი გემოვნებით შერჩეული არომატები" data-en="3 questions · A selection inspired by you">3 კითხვა · შენი გემოვნებით შერჩეული არომატები</span></div></div>
+    </section>
+
+    <section id="gifting" class="gifting section-space page-width" aria-labelledby="gifting-title">
+      <div class="gift-art reveal" aria-hidden="true"><div class="gift-halo"></div><div class="gift-box"><div class="gift-box-top"></div><div class="gift-ribbon ribbon-v"></div><div class="gift-ribbon ribbon-h"></div><div class="gift-bow bow-left"></div><div class="gift-bow bow-right"></div><span class="gift-monogram">Y<span>P</span></span><span class="gift-box-name">YOUPHORIA</span></div><div class="gift-card"><span>with love,</span><em>You.</em></div><span class="gift-art-caption">THE BEAUTY OF GIVING</span></div>
+      <div class="gift-copy reveal"><p class="eyebrow burgundy">A LITTLE THOUGHT. A LASTING FEELING.</p><h2 id="gifting-title" data-ka="აჩუქე ემოცია,&#10;რომელიც რჩება." data-en="Give a feeling.&#10;Make it last.">აჩუქე ემოცია,<br>რომელიც რჩება.</h2><p data-ka="სურნელი, საათი თუ სასაჩუქრე ბოქსი — განსაკუთრებული საჩუქარი ყოველთვის პირადია. გვითხარი, ვისთვის არჩევ საჩუქარს — შთაგონებაში ჩვენ დაგეხმარებით." data-en="A fragrance, a watch or a gift box — the most thoughtful gifts are personal. Tell us who you have in mind. We will help you find the inspiration.">სურნელი, საათი თუ სასაჩუქრე ბოქსი — განსაკუთრებული საჩუქარი ყოველთვის პირადია. გვითხარი, ვისთვის არჩევ საჩუქარს — შთაგონებაში ჩვენ დაგეხმარებით.</p><a class="button button-outline" href="https://wa.me/995574132206?text=%E1%83%92%E1%83%90%E1%83%9B%E1%83%90%E1%83%A0%E1%83%AF%E1%83%9D%E1%83%91%E1%83%90%2C%20%E1%83%A1%E1%83%90%E1%83%A9%E1%83%A3%E1%83%A5%E1%83%A0%E1%83%98%E1%83%A1%20%E1%83%A8%E1%83%94%E1%83%A0%E1%83%A9%E1%83%94%E1%83%95%E1%83%90%20%E1%83%9B%E1%83%98%E1%83%9C%E1%83%93%E1%83%90." target="_blank" rel="noopener noreferrer" data-ka="შეარჩიე საჩუქარი" data-en="Find a thoughtful gift">შეარჩიე საჩუქარი</a><span class="gift-fineprint" data-ka="შეფუთვის ვიზუალი საიტის დიზაინის კონცეფციაა." data-en="Packaging shown is a website design concept.">შეფუთვის ვიზუალი საიტის დიზაინის კონცეფციაა.</span></div>
+    </section>
+
+    <section id="about" class="about-section"><div class="page-width about-inner"><p class="eyebrow" >THE YOU IN YOUPHORIA</p><p class="about-statement reveal" data-ka="შენს სტილს ბევრი რამ ქმნის.&#10;სურნელი მას უხილავ ხელწერას მატებს." data-en="So many things make you, you.&#10;Your fragrance is the invisible signature.">შენს სტილს ბევრი რამ ქმნის.<br>სურნელი მას უხილავ ხელწერას მატებს.</p><div class="about-bottom"><span class="about-signature">Youphoria.</span><p data-ka="სუნამოები, საათები და სასაჩუქრე ბოქსები — შენი განწყობისა და განსაკუთრებული მომენტებისთვის. გამოგვყევი, აღმოაჩინე კოლექცია და მოგვწერე სასურველი პროდუქტის შესარჩევად." data-en="Fragrances, watches and gift boxes — for your everyday mood and extraordinary moments. Follow our world, explore the collection and get in touch to find your favourite.">სუნამოები, საათები და სასაჩუქრე ბოქსები — შენი განწყობისა და განსაკუთრებული მომენტებისთვის. გამოგვყევი, აღმოაჩინე კოლექცია და მოგვწერე სასურველი პროდუქტის შესარჩევად.</p></div></div></section>
+
+    <section class="social-section section-space page-width" aria-labelledby="social-title"><div class="section-heading reveal"><div><p class="eyebrow burgundy">BEHIND THE SCENT</p><h2 id="social-title" class="serif-heading">Inside <em>Youphoria.</em></h2></div><a class="social-handle" href="https://www.instagram.com/_youphoria_/" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r=".8" fill="currentColor"/></svg>@_youphoria_</a></div><div class="social-grid">
+      <a href="https://www.facebook.com/photo/?fbid=122269782788264643" target="_blank" rel="noopener noreferrer" class="social-card reveal"><div><img src="assets/social-this-is-her.jpg" alt="YOUphoria-ს პოსტი — Zadig & Voltaire This Is Her!" loading="lazy"><span class="social-photo-label">YOUPHORIA JOURNAL</span></div><span data-ka="5 დეკემბერი, 2026 · Zadig & Voltaire" data-en="5 December 2026 · Zadig & Voltaire">5 დეკემბერი, 2026 · Zadig & Voltaire</span></a>
+      <a href="https://www.facebook.com/photo/?fbid=122269782464264643" target="_blank" rel="noopener noreferrer" class="social-card reveal"><div><img src="assets/social-good-girl.jpg" alt="YOUphoria-ს პოსტი — Good Girl Gone Bad" loading="lazy"><span class="social-photo-label">A MOMENT OF YOU</span></div><span data-ka="5 დეკემბერი, 2026 · Kilian Paris" data-en="5 December 2026 · Kilian Paris">5 დეკემბერი, 2026 · Kilian Paris</span></a>
+      <a href="https://www.facebook.com/photo/?fbid=122269783538264643" target="_blank" rel="noopener noreferrer" class="social-card reveal"><div><img src="assets/social-kirke.jpg" alt="YOUphoria-ს პოსტი — Tiziana Terenzi Kirkè" loading="lazy"><span class="social-photo-label">SCENT, WITH FEELING</span></div><span data-ka="5 დეკემბერი, 2026 · Tiziana Terenzi" data-en="5 December 2026 · Tiziana Terenzi">5 დეკემბერი, 2026 · Tiziana Terenzi</span></a>
+    </div><p class="social-note" data-ka="ჩვენი Facebook-ის პოსტებიდან. აქციის მიმდინარე პირობები და ხელმისაწვდომობა გადაამოწმე მაღაზიასთან." data-en="From our Facebook journal. Please confirm current offer terms and availability with the boutique.">ჩვენი Facebook-ის პოსტებიდან. აქციის მიმდინარე პირობები და ხელმისაწვდომობა გადაამოწმე მაღაზიასთან.</p></section>
+
+    <section id="questions" class="faq-section page-width"><div class="faq-intro"><p class="eyebrow burgundy">THE FINER DETAILS</p><h2 data-ka="კარგია,&#10;როცა ყველაფერი იცი." data-en="A little clarity.&#10;A better experience.">კარგია,<br>როცა ყველაფერი იცი.</h2></div><div class="faq-list">
+      <details><summary data-ka="როგორ შევუკვეთო?" data-en="How do I place an order?">როგორ შევუკვეთო?<span>+</span></summary><p data-ka="შეარჩიე სასურველი არომატები და დაამატე კალათაში. იქიდან მოამზადებ მოთხოვნას და გადახვალ Youphoria-ს WhatsApp-ში, სადაც ფასს, მოცულობასა და ხელმისაწვდომობას დააზუსტებ. შეკვეთა დასტურდება მაღაზიასთან მიმოწერით." data-en="Add your favourite fragrances to your selection. From there, prepare an enquiry and open Youphoria’s WhatsApp to confirm prices, sizes and availability. Your order is confirmed directly with the boutique.">შეარჩიე სასურველი არომატები და დაამატე კალათაში. იქიდან მოამზადებ მოთხოვნას და გადახვალ Youphoria-ს WhatsApp-ში, სადაც ფასს, მოცულობასა და ხელმისაწვდომობას დააზუსტებ. შეკვეთა დასტურდება მაღაზიასთან მიმოწერით.</p></details>
+      <details><summary data-ka="რა ღირს მიწოდება?" data-en="What does delivery cost?">რა ღირს მიწოდება?<span>+</span></summary><p data-ka="Youphoria-ს გვერდზე მითითებულია უფასო მიწოდება საქართველოს მასშტაბით. ზუსტ ვადასა და მისამართს შეკვეთის დადასტურებისას შეათანხმებ მაღაზიასთან." data-en="Youphoria offers complimentary delivery throughout Georgia. The delivery date and address are agreed with the boutique when your order is confirmed.">Youphoria-ს გვერდზე მითითებულია უფასო მიწოდება საქართველოს მასშტაბით. ზუსტ ვადასა და მისამართს შეკვეთის დადასტურებისას შეათანხმებ მაღაზიასთან.</p></details>
+      <details><summary data-ka="არ ვიცი რომელი არომატი ავირჩიო." data-en="How do I find the right fragrance?">არ ვიცი რომელი არომატი ავირჩიო.<span>+</span></summary><p data-ka="სცადე ჩვენი სამკითხვიანი არომატის ტესტი — ის შენს გემოვნებას შესაბამის სურნელოვან ოჯახს დაუკავშირებს. პირადი რჩევისთვის მოგვწერე Instagram-ზე ან WhatsApp-ზე." data-en="Try our three-question fragrance finder to discover a scent family inspired by your preferences. For a personal recommendation, contact us on Instagram or WhatsApp.">სცადე ჩვენი სამკითხვიანი არომატის ტესტი — ის შენს გემოვნებას შესაბამის სურნელოვან ოჯახს დაუკავშირებს. პირადი რჩევისთვის მოგვწერე Instagram-ზე ან WhatsApp-ზე.</p></details>
+      <details><summary data-ka="სასაჩუქრე ბოქსიც შემიძლია შევარჩიო?" data-en="Can you help me choose a gift box?">სასაჩუქრე ბოქსიც შემიძლია შევარჩიო?<span>+</span></summary><p data-ka="დიახ, სასაჩუქრე ბოქსები Youphoria-ს ასორტიმენტის ნაწილია. შემადგენლობა, შეფუთვა და ფასი ინდივიდუალურად დააზუსტე მაღაზიასთან — მოგვწერე, ვისთვის ეძებ საჩუქარს." data-en="Yes, gift boxes are part of Youphoria’s collection. Contents, packaging and pricing are confirmed directly with the boutique — tell us who the gift is for.">დიახ, სასაჩუქრე ბოქსები Youphoria-ს ასორტიმენტის ნაწილია. შემადგენლობა, შეფუთვა და ფასი ინდივიდუალურად დააზუსტე მაღაზიასთან — მოგვწერე, ვისთვის ეძებ საჩუქარს.</p></details>
+    </div></section>
+  </main>
+
+  <footer id="contact" class="site-footer"><div class="page-width"><div class="footer-top"><div><p class="eyebrow">YOUR NEXT CHAPTER STARTS WITH A SCENT.</p><h2>Let’s find<br><em>your signature.</em></h2></div><div class="footer-connect"><p data-ka="მოგვწერე. შენი არომატი გელოდება." data-en="Say hello. Your scent is waiting.">მოგვწერე. შენი არომატი გელოდება.</p><a class="button button-cream" href="https://wa.me/995574132206" target="_blank" rel="noopener noreferrer" data-ka="მოგვწერე WhatsApp-ზე" data-en="Chat on WhatsApp">მოგვწერე WhatsApp-ზე</a><a class="email-link" href="mailto:Beoutstandly@gmail.com">Beoutstandly@gmail.com</a></div></div><div class="footer-middle"><div class="footer-links"><a href="#collection" data-ka="კოლექცია" data-en="Collection">კოლექცია</a><a href="#gifting" data-ka="საჩუქრები" data-en="Gifting">საჩუქრები</a><a href="#questions" data-ka="ხშირი კითხვები" data-en="Questions">ხშირი კითხვები</a></div><div class="footer-social"><a href="https://www.instagram.com/_youphoria_/" target="_blank" rel="noopener noreferrer">Instagram</a><a href="https://www.facebook.com/people/YOUphoria/61557939298526/" target="_blank" rel="noopener noreferrer">Facebook</a><a href="https://www.tiktok.com/@yyouphoriaa" target="_blank" rel="noopener noreferrer">TikTok</a></div></div><div class="footer-wordmark" aria-hidden="true">YOUPHORIA</div><div class="footer-bottom"><span>© 2026 YOUphoria</span><span data-ka="შექმნილი შენს შეგრძნებებზე ფიქრით." data-en="Made for the way you feel.">შექმნილი შენს შეგრძნებებზე ფიქრით.</span><button id="back-top" data-ka="დაბრუნდი ზემოთ" data-en="Back to the beginning">დაბრუნდი ზემოთ</button></div></div></footer>
+  <div id="overlay-root"></div>
+</body>
+</html>

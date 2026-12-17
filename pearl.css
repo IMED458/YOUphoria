@@ -1,0 +1,105 @@
+/* Light campaign. The logo's midnight ink, warm pearl and two shades of smoke. */
+:root[data-look="pearl"] {
+  --nightshade:#142c40;
+  --pine:#1e2e3a;
+  --forest:#243c4e;
+  --stem:#344d5e;
+  --branch:#4d5e6c;
+  --leafink:#5a6873;
+  --evergreen:#606972;
+  --moss:#865e58;
+  --herb:#ac9591;
+  --sage:#c4afab;
+  --clover:#d7c9c6;
+  --mist:#ddd8d4;
+  --lime:#d6b9b3;
+  --citrus:#eadbd6;
+  --cloud:#eeebe8;
+  --veil:#f3f0ec;
+  --shade:#f7f3ef;
+  --porcelain:#fbfaf7;
+  --night:#f3f0e9;
+  --atmosphere:#fdfbf7;
+  --accent:#172d40;
+  --nav-ink:#172d40;
+  --silk:url("assets/pearl-smoke.webp");
+}
+[data-look=pearl] .announcement { background:var(--accent);color:var(--porcelain) }
+[data-look=pearl] .site-header { border-color:#263c521c }
+[data-look=pearl] .wordmark {
+  display:block;flex:none;width:clamp(162px,14.5vw,228px);height:42px;
+  padding:0;font-size:0;background:url("assets/youphoria-navy.svg") center / 100% auto no-repeat;
+}
+[data-look=pearl] .language-other,[data-look=pearl] .language-divider { color:var(--branch) }
+[data-look=pearl] .icon-button:hover,[data-look=pearl] .language-toggle:hover .language-other { color:var(--moss) }
+[data-look=pearl] .mobile-nav { border-color:#172d4026;box-shadow:0 14px 22px #172d4014 }
+[data-look=pearl] #scent-progress { background:linear-gradient(90deg,#a88078,#172d40 77%,#23639b) }
+[data-look=pearl] .hero {
+  background:radial-gradient(ellipse at 53% 38%,#fffdf9 7%,#f6f4ef 48%,#e8e5dc 106%);
+}
+[data-look=pearl] .hero-silk {
+  width:61%;inset:calc(var(--nav-height) * .53) 0 0 auto;
+  background-size:100% 100%;
+  mask-image:linear-gradient(90deg,transparent,#0009 18%,#000 40%);
+  mix-blend-mode:multiply;
+}
+[data-look=pearl] .hero::before {
+  background:linear-gradient(to bottom,#efede6 0%,#efede6ee var(--nav-height),transparent 25%,transparent 82%,#f0ede6da 95%,#ece9e0);
+}
+[data-look=pearl] .hero-grain { opacity:.035 }
+[data-look=pearl] .hero h1 em { color:var(--moss) }
+[data-look=pearl] .hero-ctas .button-cream { color:var(--porcelain) }
+[data-look=pearl] .hero-ctas .button-cream:hover { background:var(--moss) }
+[data-look=pearl] .hero-ctas .text-button.light { border-color:#172d4099 }
+[data-look=pearl] .hero-ctas .text-button.light:hover { color:var(--moss);border-color:currentColor }
+[data-look=pearl] .scroll-line { background:#172d4040 }
+[data-look=pearl] .bottle-halo {
+  inset:5% 0;opacity:.9;background:radial-gradient(closest-side,#fffef9 10%,#fffdf88a 54%,transparent);
+}
+[data-look=pearl] #scent-canvas { mix-blend-mode:normal;opacity:.72 }
+[data-look=pearl] #hero-bottle {
+  filter:drop-shadow(22px 34px 23px #53392e38) drop-shadow(-8px 15px 32px #1e374219);
+}
+[data-look=pearl] .bottle-shadow { background:#192e4240;bottom:4%;left:30%;width:47%;height:7% }
+[data-look=pearl] .hero-product-caption .eyebrow { border-color:#172d4080 }
+[data-look=pearl] .hero-product-caption .circle-button { border-color:#172d4070;background:#f8f6f167 }
+[data-look=pearl] .hero-product-caption:hover .circle-button,
+[data-look=pearl] .hero-visual:has(.bottle-open:hover) .circle-button { background:var(--accent);color:var(--porcelain) }
+[data-look=pearl] .panel-eyebrow,[data-look=pearl] .serif-heading em { color:var(--moss) }
+[data-look=pearl] .favorite-button.is-active svg { fill:var(--moss);stroke:var(--moss) }
+[data-look=pearl] .size-option.is-active { border-color:var(--moss) }
+[data-look=pearl] .service-strip { background:#e8e4db;border-bottom-color:#d8d4cb }
+[data-look=pearl] .service-strip svg { stroke:var(--moss) }
+@media(max-width:960px) {
+  [data-look=pearl] .hero-silk { width:64%;inset-block:calc(var(--nav-height) * .76) 2%;mask-image:linear-gradient(90deg,transparent,#000 37%) }
+  [data-look=pearl] .hero::before { background:linear-gradient(to bottom,#efede6 0%,#efede6fa var(--nav-height),transparent 24%,transparent 79%,#efece5 99%) }
+}
+@media(max-width:670px) {
+  [data-look=pearl] .wordmark { width:clamp(110px,35vw,165px) }
+  [data-look=pearl] .hero { background:linear-gradient(to bottom,#f2f0e9,#fcfbf8 42%,#f3f1eb 79%,#ece9e1) }
+  [data-look=pearl] .hero-silk {
+    width:100%;inset:calc(var(--nav-height) * .77) 0 auto;height:calc(var(--frame) * .556);
+    mask-image:linear-gradient(180deg,transparent,#000 15%,#000 80%,transparent);
+  }
+  [data-look=pearl] .hero::before { background:linear-gradient(to bottom,#f2f0e9 0%,#f2f0e9e0 var(--nav-height),transparent 18%) }
+  [data-look=pearl] .bottle-shadow { bottom:9%;opacity:.65 }
+  [data-look=pearl] .hero-product-caption .circle-button { background:var(--porcelain);border-color:#142c4080 }
+  [data-look=pearl] .caption-name { text-shadow:0 1px 4px #f9f6f2,0 0 9px #fffcf9 }
+  [data-look=pearl] #hero-bottle { filter:drop-shadow(12px 20px 14px #53392e38) drop-shadow(-6px 11px 18px #1e374212) }
+}
+/* Search inside narrow drawers */
+[data-look=pearl] .search-field { position:relative;display:flex;align-items:center }
+[data-look=pearl] .search-field .shop-icon { position:absolute;left:14px;pointer-events:none }
+[data-look=pearl] .search-field svg { width:19px;height:19px }
+[data-look=pearl] .search-field input {
+  padding:13px 12px 13px 43px;min-width:0;outline-offset:1px;
+  text-overflow:ellipsis;border-color:var(--sage);
+}
+[data-look=pearl] .search-caption { margin:22px 0 10px;font-size:.9rem;font-weight:500 }
+[data-look=pearl] .search-result-name { margin:4px 0 }
+@media(max-width:670px) {
+  [data-look=pearl] .search-field input::placeholder { font-size:.875rem }
+  [data-look=pearl] .hero-product-caption .caption-name {
+    text-shadow:0 1px 4px #fff,0 -1px 4px #fff,1px 0 6px #fff,-1px 0 6px #fff;
+  }
+}

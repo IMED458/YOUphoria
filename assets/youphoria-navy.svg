@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 214 21">
+  <title>YOUphoria</title>
+  <g fill="none" stroke="#172d40" stroke-width="4.1">
+    <path d="M2 1l7.6 10.9L17.2 1M9.6 11v9"/>
+    <circle cx="33.4" cy="10.5" r="8.25"/>
+    <path d="M54 1v10.5a7 7 0 0 0 14 0V1M81 20V3h6.7c7.6 0 7.6 10.4 0 10.4H81M105 1v19m14-19v19m-14-9.7h14"/>
+    <circle cx="140.2" cy="10.5" r="8.25"/>
+    <path d="M161 20V3h6.1c7.7 0 7.7 9.8 0 9.8H161m6.4 0 5.8 7.2M184.5 1v19" transform="translate(-2 0)"/>
+    <path d="M0 19l8-17 8 17M3.3 13.2h9.4" transform="translate(195 .5) scale(1.05 .99)"/>
+  </g>
+</svg>

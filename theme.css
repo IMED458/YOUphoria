@@ -1,0 +1,243 @@
+/* The Pearl & Ink palette is defined in pearl.css. */
+:root {
+  --wine: var(--forest);
+  --wine-light: var(--leafink);
+  --ink: var(--pine);
+  --paper: var(--porcelain);
+  --rose: var(--cloud);
+  --muted: var(--evergreen);
+  --line: var(--mist);
+  --citron: var(--citrus);
+}
+body { background: var(--paper); color: var(--ink); }
+::selection { background: var(--lime); color: var(--pine); }
+button:focus-visible, a:focus-visible, summary:focus-visible,
+input:focus-visible, select:focus-visible, textarea:focus-visible {
+  outline-color: var(--leafink);
+}
+.burgundy { color: var(--wine-light); }
+.button-burgundy { background: var(--wine); color: var(--paper); }
+.button-burgundy:hover { background: var(--stem); color: #ffffff; }
+.button-outline { border-color: var(--moss); color: var(--wine); }
+.button-outline:hover { background: var(--wine); color: var(--citron); }
+.text-button { color: var(--wine); border-color: var(--herb); }
+.text-button:hover { color: var(--leafink); border-color: var(--leafink); }
+
+/* A crisp citron transition from the dark hero to the collection. */
+.service-strip { background: var(--citron); border-bottom-color: var(--lime); }
+.service-strip > div { color: var(--stem); }
+.service-strip > div + div { border-color: var(--clover); }
+.service-strip svg { stroke: var(--branch); }
+
+/* Catalogue. Product photography retains its own true colours. */
+#collection, .social-section, .gifting, .faq-section { color: var(--ink); }
+.section-heading h2, .product-title, .product-title-button { color: var(--ink); }
+.section-intro, .catalog-options, #result-count { color: var(--muted); }
+.catalog-tools, .catalog-footer, .product-bottom { border-color: var(--line); }
+.category-tabs button { color: var(--evergreen); }
+.category-tabs button:hover { color: var(--stem); }
+.category-tabs button.is-active { color: var(--wine); }
+.category-tabs button::after { background: var(--branch); }
+.sort-wrap select { color: var(--branch); }
+.sort-wrap option { background: var(--paper); color: var(--ink); }
+.sort-wrap svg { color: var(--leafink); }
+.product-visual { background: var(--veil); }
+.product-card:nth-child(3n + 2) .product-visual { background: var(--cloud); }
+.product-card:nth-child(3n) .product-visual { background: var(--veil); }
+.product-brand { color: var(--evergreen); }
+.product-family, .product-size { color: var(--evergreen); }
+.product-price { color: var(--stem); }
+.product-title-button:hover { color: var(--leafink); }
+.product-tag { color: var(--branch); }
+.favorite-button { color: var(--branch); background: color-mix(in srgb, var(--porcelain) 90.2%, transparent); }
+.favorite-button:hover { color: var(--forest); background: var(--citrus); }
+.favorite-button.is-active { background: var(--citrus); }
+.favorite-button.is-active svg { fill: var(--branch); stroke: var(--branch); }
+.quick-add { background: var(--porcelain); border-color: var(--clover); color: var(--stem); }
+.quick-add:hover { background: var(--forest); color: var(--citron); }
+.catalog-note { color: var(--evergreen); }
+
+/* Preserve the corrected full-bottle crop. */
+.product-card[data-product-id="this-is-her"] .product-image-button { padding: 10%; }
+.product-card[data-product-id="this-is-her"] .product-image {
+  object-fit: contain;
+  mix-blend-mode: multiply;
+  transform: none;
+}
+.product-card[data-product-id="this-is-her"]:hover .product-image {
+  transform: scale(1.055) translateY(-6px);
+}
+
+.finder-card {
+  background: radial-gradient(ellipse at 67% 32%, var(--stem) 0%, var(--forest) 44%, var(--nightshade) 100%);
+  color: var(--citron);
+}
+.finder-card::before, .finder-card::after { border-color: color-mix(in srgb, var(--lime) 17.3%, transparent); }
+.finder-monogram { color: var(--citrus); opacity: .085; }
+.finder-card .eyebrow { color: var(--clover); }
+.finder-card h3 { color: var(--porcelain); }
+.finder-card p:not(.eyebrow) { color: var(--clover); }
+.finder-card .shop-btn { background: var(--citron); color: var(--forest); border-color: var(--citron); }
+.finder-card .shop-btn:hover { background: var(--shade); color: var(--pine); }
+.finder-card button:focus-visible { outline-color: var(--citron); }
+
+/* Scent story. A pale-green editorial panel beside the original image. */
+.scent-story { background: var(--cloud); color: var(--forest); }
+.story-image { background: var(--nightshade); }
+.story-image img { mix-blend-mode: normal; object-position: center center; filter: none; }
+.image-caption { color: var(--porcelain); text-shadow: 0 1px 12px color-mix(in srgb, var(--nightshade) 76.9%, transparent); }
+.story-image-word { color: color-mix(in srgb, var(--citrus) 60.0%, transparent); }
+.story-copy .eyebrow { color: var(--leafink); }
+.story-copy h2 { color: var(--forest); }
+.story-copy p:not(.eyebrow) { color: var(--branch); }
+.scent-families { color: var(--branch); }
+.scent-families span:nth-child(even) { color: var(--moss); }
+.quiz-small { color: var(--leafink); }
+.story-copy .button-burgundy { background: var(--forest); color: var(--shade); }
+.story-copy .button-burgundy:hover { background: var(--branch); }
+
+/* Gift packaging */
+.gift-halo { background: radial-gradient(ellipse, var(--mist) 0%, color-mix(in srgb, var(--cloud) 50.2%, transparent) 37%, transparent 68%); }
+.gift-box {
+  background: linear-gradient(125deg, var(--stem) 0%, var(--forest) 43%, var(--nightshade) 100%);
+  border-color: var(--moss);
+  box-shadow: 27px 45px 35px color-mix(in srgb, var(--forest) 16.9%, transparent);
+}
+.gift-box::before { border-color: color-mix(in srgb, var(--lime) 23.9%, transparent); }
+.gift-box-top { box-shadow: inset -12px -10px 15px color-mix(in srgb, var(--nightshade) 25.1%, transparent); }
+.gift-ribbon {
+  background: linear-gradient(90deg, var(--sage), var(--citrus) 46%, var(--clover) 79%, var(--sage));
+  box-shadow: 2px 4px 6px color-mix(in srgb, var(--pine) 22.0%, transparent);
+}
+.ribbon-h { background: linear-gradient(0deg, var(--sage), var(--citrus) 46%, var(--clover) 79%, var(--sage)); }
+.gift-bow {
+  border-color: var(--lime);
+  box-shadow: inset 1px 2px 9px color-mix(in srgb, var(--leafink) 33.3%, transparent), 3px 5px 10px color-mix(in srgb, var(--nightshade) 31.4%, transparent);
+}
+.gift-monogram, .gift-box-name { color: var(--lime); }
+.gift-card { background: var(--shade); color: var(--stem); border-color: var(--clover); box-shadow: 12px 19px 25px color-mix(in srgb, var(--forest) 14.1%, transparent); }
+.gift-card em { color: var(--leafink); }
+.gift-copy h2 { color: var(--ink); }
+.gift-copy p:not(.eyebrow) { color: var(--muted); }
+.gift-art-caption, .gift-fineprint { color: var(--evergreen); }
+
+/* Brand statement. */
+.about-section { background: var(--forest); color: var(--porcelain); }
+.about-section::before { color: var(--citrus); opacity: .035; }
+.about-inner > .eyebrow { color: var(--lime); }
+.about-statement { color: var(--shade); }
+.about-bottom { border-color: color-mix(in srgb, var(--clover) 18.0%, transparent); }
+.about-signature { color: var(--citrus); }
+.about-bottom > p { color: var(--clover); }
+
+/* Social journal and useful information. */
+.serif-heading em { color: var(--leafink); }
+.social-handle { color: var(--branch); }
+.social-handle:hover { color: var(--forest); }
+.social-card > div { background: var(--cloud); }
+.social-card img { filter: saturate(.95); }
+.social-card:hover img { filter: saturate(1); }
+.social-photo-label { color: var(--stem); background: color-mix(in srgb, var(--shade) 92.9%, transparent); }
+.social-card > span, .social-note { color: var(--evergreen); }
+.faq-list { border-top-color: var(--sage); }
+.faq-list details { border-bottom-color: var(--line); }
+.faq-list summary { color: var(--forest); }
+.faq-list summary > span { color: var(--leafink); }
+.faq-list details[open] summary { color: var(--branch); }
+.faq-list details p { color: var(--leafink); }
+
+/* Footer. */
+.site-footer { background: var(--nightshade); color: var(--shade); }
+.footer-top { border-color: color-mix(in srgb, var(--clover) 17.3%, transparent); }
+.footer-top .eyebrow { color: var(--clover); }
+.footer-top h2 { color: var(--shade); }
+.footer-top h2 em { color: var(--lime); }
+.footer-connect > p { color: var(--clover); }
+.footer-connect .button { background: var(--citron); color: var(--forest); }
+.footer-connect .button:hover { background: var(--shade); color: var(--pine); }
+.email-link { color: var(--clover); border-color: color-mix(in srgb, var(--sage) 40.0%, transparent); }
+.email-link:hover { color: var(--shade); border-color: var(--citrus); }
+.footer-links, .footer-social { color: var(--clover); }
+.footer-middle a:hover { color: var(--shade); }
+.footer-wordmark { color: var(--lime); opacity: .25; }
+.footer-bottom { color: var(--sage); border-color: color-mix(in srgb, var(--clover) 17.3%, transparent); }
+.site-footer :focus-visible { outline-color: var(--citron); }
+
+/* Commerce surfaces. Keep functional dimensions and responsive layouts. */
+.shop-backdrop { background: color-mix(in srgb, var(--nightshade) 87.8%, transparent); }
+.shop-panel { color: var(--ink); background: var(--paper); box-shadow: 0 20px 100px color-mix(in srgb, var(--nightshade) 33.3%, transparent); }
+.panel-header, .panel-footer { border-color: var(--line); }
+.panel-eyebrow { color: var(--evergreen); }
+.panel-title { color: var(--forest); }
+.panel-close { border-color: var(--clover); color: var(--branch); background: var(--porcelain); }
+.panel-close:hover { background: var(--cloud); }
+.shop-btn { color: var(--stem); border-color: var(--sage); }
+.shop-btn.primary { background: var(--forest); color: var(--shade); border-color: var(--forest); }
+.shop-btn.primary:hover { background: var(--branch); border-color: var(--branch); color: #ffffff; }
+.shop-btn.secondary { background: transparent; color: var(--stem); }
+.shop-btn.secondary:hover { background: var(--cloud); border-color: var(--herb); }
+.shop-input { background: var(--porcelain); color: var(--forest); border-color: var(--sage); outline-color: var(--moss); accent-color: var(--leafink); }
+.shop-input::placeholder { color: var(--evergreen); opacity: 1; }
+.shop-note { color: var(--evergreen); }
+.empty-state > .shop-icon { color: var(--moss); }
+.empty-title { color: var(--forest); }
+.empty-description { color: var(--evergreen); }
+.shop-toast { background: var(--forest); color: var(--citrus); box-shadow: 0 8px 30px color-mix(in srgb, var(--pine) 20.0%, transparent); }
+
+.product-detail-image { position: relative; background: var(--cloud); mix-blend-mode: normal; }
+.product-detail-image .product-image { width: 100%; height: 100%; object-fit: contain; }
+.product-detail-info > p:not(.product-brand):not(.product-family):not(.shop-note):not(.product-price) { color: var(--leafink); }
+.product-detail-info > p.detail-price:not(.product-brand):not(.product-family):not(.shop-note):not(.product-price) { color: var(--stem); }
+.product-detail-info h3, .product-detail-info label { color: var(--stem); }
+.product-detail-family, .size-pending { color: var(--branch); }
+.product-source-link { color: var(--branch); border-color: var(--sage); }
+.product-source-link:hover { color: var(--stem); border-color: var(--leafink); }
+.note-chip { color: var(--branch); background: var(--veil); border-color: var(--clover); }
+.size-option { color: var(--stem); border-color: var(--sage); }
+.size-option:hover { background: var(--cloud); }
+.size-option.is-active { color: var(--forest); background: var(--citrus); border-color: var(--leafink); }
+.quantity-control { color: var(--stem); border-color: var(--clover); background: var(--porcelain); }
+.quantity-button:not(:disabled):hover { background: var(--cloud); }
+.quantity-value { color: var(--forest); }
+.cart-line, .search-result { border-color: var(--line); }
+.cart-thumb { background: var(--cloud); }
+.cart-line-name { color: var(--forest); }
+.cart-line-meta { color: var(--evergreen); }
+.cart-remove { color: var(--leafink); }
+.cart-remove:hover { color: var(--forest); }
+.cart-summary { color: var(--evergreen); }
+.cart-summary strong { color: var(--stem); }
+
+.search-field { color: var(--leafink); }
+.search-caption, .search-result-family { color: var(--evergreen); }
+.search-result img { background: var(--cloud); }
+.search-result:hover { background: color-mix(in srgb, var(--cloud) 50.2%, transparent); }
+.search-result-info { display: grid; gap: 4px; }
+.search-result-name, .search-result-family { display: block; }
+.search-result-name { color: var(--forest); }
+.enquiry-description { color: var(--leafink); }
+.enquiry-text { color: var(--stem); background: var(--veil); border-color: var(--clover); }
+.enquiry-status { color: var(--branch); }
+.enquiry-actions { display: flex; gap: 12px; flex-wrap: wrap; }
+.enquiry-actions .shop-btn { flex: 1; }
+
+.quiz-intro { color: var(--leafink); margin-bottom: 24px; }
+.quiz-progress-segment { background: var(--mist); }
+.quiz-progress-segment.is-active, .quiz-progress-segment.is-complete { background: var(--moss); }
+.quiz-step, .quiz-progress-label { color: var(--evergreen); }
+.quiz-question { color: var(--forest); }
+.quiz-option { color: var(--branch); background: var(--veil); border-color: var(--clover); }
+.quiz-option:hover { color: var(--forest); background: var(--citrus); border-color: var(--moss); }
+.quiz-option .shop-icon { color: var(--moss); }
+.quiz-back { color: var(--leafink); }
+.quiz-result-overline { color: var(--evergreen); }
+.quiz-result-family, .quiz-family-title { color: var(--stem); }
+.quiz-result-description, .quiz-family-description { color: var(--leafink); }
+.quiz-result-sub { color: var(--evergreen); }
+.quiz-results .product-visual { background: var(--cloud); }
+
+@media (max-width: 600px) {
+  .service-strip > div + div { border-color: var(--clover); }
+  .story-image { height: 370px; min-height: 370px; }
+  .story-image img { object-position: center 44%; }
+}
